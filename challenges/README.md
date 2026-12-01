@@ -23,5 +23,5 @@ git checkout -b challenge/nama-kamu
 
 ## Aturan Main
 - Commit setiap kali menyelesaikan 1 tantangan dengan pesan commit yang jelas (contoh: `feat: migrate styling to tailwindcss`).
-- Pastikan `npm run build` tetap lulus tanpa error TypeScript/ESLint di akhir setiap tantangan.
+- Pastikan `npm run build` tetap lulus tanpa error ESLint/build di akhir setiap tantangan.
 - Tetap gunakan **Route Handlers** (`src/app/api/...`) untuk komunikasi ke backend/database.

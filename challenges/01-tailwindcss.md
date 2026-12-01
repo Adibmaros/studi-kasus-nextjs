@@ -8,7 +8,7 @@ Pada Level 1 sampai Level 3, aplikasi sengaja dibuat menggunakan **CSS murni** (
 - Membuat layout responsif untuk desktop dan mobile.
 
 ## Kriteria Selesai (Acceptance Criteria)
-- [ ] Tailwind CSS terinstall dan terkonfigurasi dengan benar (`postcss.config.mjs` / `tailwind.config.ts` atau Tailwind v4 CSS-first config).
+- [ ] Tailwind CSS terinstall dan terkonfigurasi dengan benar (`postcss.config.mjs` / `tailwind.config.js` atau Tailwind v4 CSS-first config).
 - [ ] Class CSS kustom di `src/app/globals.css` sudah dihapus dan diganti dengan utility classes Tailwind CSS di seluruh halaman dan komponen (`Navbar`, `ProductList`, `ProductForm`, halaman `/`, `/login`, `/register`, `/admin`).
 - [ ] Tampilan tetap rapi, konsisten, dan responsif di ukuran layar mobile maupun desktop.
 - [ ] `npm run build` berjalan sukses tanpa error.
@@ -17,5 +17,5 @@ Pada Level 1 sampai Level 3, aplikasi sengaja dibuat menggunakan **CSS murni** (
 1. Ikuti panduan resmi Tailwind CSS untuk Next.js:
    - Tailwind v3: `npm install -D tailwindcss@^3 postcss autoprefixer && npx tailwindcss init -p`
    - atau Tailwind v4: `npm install -D tailwindcss @tailwindcss/postcss postcss`
-2. Jika menggunakan Tailwind v3, pastikan `content` di `tailwind.config.ts` mencakup `./src/**/*.{js,ts,jsx,tsx,mdx}`.
-3. Mulailah refactor dari `Navbar.tsx` dan `layout.tsx`, lalu lanjut ke halaman katalog (`/`), form login/register, dan dashboard `/admin`.
+2. Jika menggunakan Tailwind v3, pastikan `content` di `tailwind.config.js` mencakup `./src/**/*.{js,jsx,mdx}`.
+3. Mulailah refactor dari `Navbar.jsx` dan `layout.jsx`, lalu lanjut ke halaman katalog (`/`), form login/register, dan dashboard `/admin`.

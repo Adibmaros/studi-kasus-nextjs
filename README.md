@@ -1,6 +1,6 @@
 # Studi Kasus Next.js Fullstack Bertingkat
 
-Selamat datang di repository pembelajaran **Next.js Fullstack (App Router + TypeScript + Prisma 5)**!  
+Selamat datang di repository pembelajaran **Next.js Fullstack (App Router + JavaScript + Prisma 5)**!  
 Repository ini dirancang secara bertingkat menggunakan **Git Branch**, sehingga kamu bisa belajar langkah demi langkah dan membandingkan perubahan kode antar tingkatan menggunakan `git diff`.
 
 ---

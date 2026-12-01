@@ -9,8 +9,8 @@ Di kode dasar, pengambilan data produk menggunakan `useEffect` + `fetch()` manua
 
 ## Kriteria Selesai (Acceptance Criteria)
 - [ ] `@tanstack/react-query` terinstall (opsional: tambah `@tanstack/react-query-devtools` untuk debugging).
-- [ ] Membuat `QueryProvider` client component (`src/components/QueryProvider.tsx`) dan membungkus aplikasi di `src/app/layout.tsx`.
-- [ ] Membuat custom hooks terpisah (misal di `src/hooks/useProducts.ts`) yang membungkus:
+- [ ] Membuat `QueryProvider` client component (`src/components/QueryProvider.jsx`) dan membungkus aplikasi di `src/app/layout.jsx`.
+- [ ] Membuat custom hooks terpisah (misal di `src/hooks/useProducts.js`) yang membungkus:
   - `useProducts()` (`useQuery` ke `GET /api/products`)
   - `useProduct(id)` (`useQuery` ke `GET /api/products/[id]`)
   - `useCreateProduct()` (`useMutation` ke `POST /api/products`)
@@ -25,5 +25,5 @@ Di kode dasar, pengambilan data produk menggunakan `useEffect` + `fetch()` manua
    ```bash
    npm install @tanstack/react-query
    ```
-2. Pastikan instance `new QueryClient()` dibuat di dalam `useState(() => new QueryClient())` pada `QueryProvider.tsx` agar tidak di-reset setiap re-render di Next.js App Router.
+2. Pastikan instance `new QueryClient()` dibuat di dalam `useState(() => new QueryClient())` pada `QueryProvider.jsx` agar tidak di-reset setiap re-render di Next.js App Router.
 3. Semua request tetap memanggil **Route Handlers** (`/api/products`), bukan langsung ke Prisma.

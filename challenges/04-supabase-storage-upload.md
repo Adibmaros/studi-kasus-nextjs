@@ -22,17 +22,17 @@ Di tantangan ini, kamu akan menambahkan fitur **upload gambar produk** yang disi
 - [ ] **Frontend:**
   - Tambah input file gambar + preview gambar pada form Create & Edit Product di `/admin`.
   - Tampilkan gambar produk di halaman publik (`/`) dan tabel admin (`/admin`), dengan placeholder jika produk belum memiliki gambar.
-- [ ] Konfigurasi `images.remotePatterns` di `next.config.ts` jika menggunakan komponen `<Image />` dari `next/image`.
+- [ ] Konfigurasi `images.remotePatterns` di `next.config.mjs` jika menggunakan komponen `<Image />` dari `next/image`.
 - [ ] `npm run build` berjalan sukses tanpa error.
 
 ## Petunjuk (Hints)
-1. Buat helper client Supabase khusus server di `src/lib/supabase-admin.ts`:
-   ```ts
+1. Buat helper client Supabase khusus server di `src/lib/supabase-admin.js`:
+   ```js
    import { createClient } from "@supabase/supabase-js";
 
    export const supabaseAdmin = createClient(
-     process.env.NEXT_PUBLIC_SUPABASE_URL!,
-     process.env.SUPABASE_SERVICE_ROLE_KEY!
+     process.env.NEXT_PUBLIC_SUPABASE_URL,
+     process.env.SUPABASE_SERVICE_ROLE_KEY
    );
    ```
 2. Di `POST /api/upload`, konversi `File` ke `ArrayBuffer` / `Buffer` sebelum diupload ke `supabaseAdmin.storage.from("product-images").upload(...)`.
