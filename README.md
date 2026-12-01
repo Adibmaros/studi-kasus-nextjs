@@ -23,6 +23,7 @@ Pastikan perangkat kamu sudah terinstall:
 | `level-1-crud-mysql` | Fundamental Next.js Fullstack, Prisma 5, CRUD via Route Handlers, dan build production | MySQL Lokal |
 | `level-2-auth-admin` | Autentikasi dengan Auth.js (NextAuth v5), Register & Login, Middleware & Proteksi API Admin | MySQL Lokal |
 | `level-3-supabase` | Migrasi database dari MySQL lokal ke Cloud PostgreSQL (Supabase) + Connection Pooling | Supabase (PostgreSQL) |
+| `tantangan/bug-hunt` | Tantangan mencari & menjelaskan 5 bug tersembunyi (Next.js 15, Auth.js, Prisma, Supabase) | Supabase (PostgreSQL) |
 
 ---
 
