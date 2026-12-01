@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
+import { auth } from "@/lib/auth";
 
-// GET /api/products/[id] - Ambil detail 1 produk
+// GET /api/products/[id] - Publik: Ambil detail 1 produk
 export async function GET(_request, context) {
   try {
     const { id } = await context.params;
@@ -35,9 +36,17 @@ export async function GET(_request, context) {
   }
 }
 
-// PUT /api/products/[id] - Update produk
+// PUT /api/products/[id] - Khusus Admin (wajib login): Update produk
 export async function PUT(request, context) {
   try {
+    const session = await auth();
+    if (!session?.user) {
+      return NextResponse.json(
+        { error: "Unauthorized. Silakan login terlebih dahulu." },
+        { status: 401 }
+      );
+    }
+
     const { id } = await context.params;
     const productId = Number(id);
 
@@ -107,9 +116,17 @@ export async function PUT(request, context) {
   }
 }
 
-// DELETE /api/products/[id] - Hapus produk
+// DELETE /api/products/[id] - Khusus Admin (wajib login): Hapus produk
 export async function DELETE(_request, context) {
   try {
+    const session = await auth();
+    if (!session?.user) {
+      return NextResponse.json(
+        { error: "Unauthorized. Silakan login terlebih dahulu." },
+        { status: 401 }
+      );
+    }
+
     const { id } = await context.params;
     const productId = Number(id);
 

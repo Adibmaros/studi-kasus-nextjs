@@ -1,17 +1,21 @@
+import AuthProvider from "@/components/AuthProvider";
 import Navbar from "@/components/Navbar";
 import "./globals.css";
 
 export const metadata = {
-  title: "Katalog Produk — Level 1 CRUD MySQL",
-  description: "Studi kasus Next.js Fullstack + Prisma 5 + MySQL Lokal",
+  title: "Katalog Produk — Level 2 Auth.js & Admin",
+  description:
+    "Studi kasus Next.js Fullstack + Prisma 5 + MySQL + Auth.js (NextAuth v5)",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="id">
       <body>
-        <Navbar />
-        <main className="container">{children}</main>
+        <AuthProvider>
+          <Navbar />
+          <main className="container">{children}</main>
+        </AuthProvider>
       </body>
     </html>
   );
