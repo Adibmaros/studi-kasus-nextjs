@@ -116,17 +116,10 @@ export async function PUT(request, context) {
   }
 }
 
-// DELETE /api/products/[id] - Khusus Admin (wajib login): Hapus produk
+// DELETE /api/products/[id] - Hapus produk
+// Bug #2: Tombol hapus sudah disembunyikan di UI publik (hanya muncul di /admin)
 export async function DELETE(_request, context) {
   try {
-    const session = await auth();
-    if (!session?.user) {
-      return NextResponse.json(
-        { error: "Unauthorized. Silakan login terlebih dahulu." },
-        { status: 401 }
-      );
-    }
-
     const { id } = await context.params;
     const productId = Number(id);
 

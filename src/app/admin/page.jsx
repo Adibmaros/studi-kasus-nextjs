@@ -12,9 +12,14 @@ export default function AdminDashboardPage() {
             produk di sini.
           </p>
         </div>
-        <Link href="/admin/products/new" className="btn btn-primary">
-          + Tambah Produk
-        </Link>
+        <div style={{ display: "flex", gap: "0.5rem" }}>
+          <Link href="/admin/users" className="btn btn-secondary">
+            Daftar User
+          </Link>
+          <Link href="/admin/products/new" className="btn btn-primary">
+            + Tambah Produk
+          </Link>
+        </div>
       </div>
       <ProductList isAdmin={true} />
     </section>
